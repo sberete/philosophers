@@ -4,6 +4,8 @@ The dining philosophers problem, written twice in C: once with threads and mutex
 
 Built as the philosophers project of the 42 curriculum.
 
+![Five philosophers around a round table, one fork between each pair](assets/table.png)
+
 ## The problem
 
 Philosophers sit around a round table. There is one fork between each pair of neighbours, and a philosopher needs both forks to eat. They alternate between thinking, eating and sleeping. If a philosopher does not start eating within `time_to_die` milliseconds of their last meal, they die, and the simulation stops.
