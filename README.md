@@ -73,7 +73,7 @@ Mandatory version:
 - a print mutex, so two messages never mix on the same line
 - a monitor thread that checks every philosopher's last meal and reports a death, which sets a shared flag every thread reads to stop
 
-The usual deadlock fix is applied: philosophers with an even number take their left fork first, the others take their right fork first, so no cycle of waiting can form.
+The usual deadlock fix is applied: philosophers with an even number take their right fork first, the others take their left fork first, so no cycle of waiting can form.
 
 Bonus version:
 
